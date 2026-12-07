@@ -76,7 +76,7 @@
  MESSAGE_TYPE_PROMISING_ADMIRAL_MESSAGE: "Officer $PROMISING_LEADER|Y$ has demonstrated exceptional talent during their career and has been recommended for promotion. \n\nReview the §Badmiral§! candidates list to grant $PROMISING_LEADER|Y$ a command."
 
  MESSAGE_TYPE_PROMISING_LEADER_MESSAGE_TOP: "$PROMISING_LEADER|Y$ is available for promotion."
- MESSAGE_TYPE_PROMISING_ADMIRAL_MESSAGE_BOTTOM: "Review the §Rleader§! list to grant them a command."
+ MESSAGE_TYPE_PROMISING_COMMANDER_MESSAGE_BOTTOM: "Review the §Rleader§! list to grant them a command."
  MESSAGE_TYPE_PROMISING_SCIENTIST_MESSAGE_BOTTOM: "Review the §Bleader§! list to grant them a position."
  MESSAGE_TYPE_PROMISING_GOVERNOR_MESSAGE_BOTTOM: "Review the §Gleader§! list to grant them a position."
  MESSAGE_TYPE_PROMISING_GENERAL_MESSAGE_BOTTOM: "Review the §Hleader§! list to grant them a command."
@@ -106,6 +106,8 @@
  MESSAGE_TYPE_SYMBIONT_LEADER_TITLE: "New Symbiont Host"
  MESSAGE_TYPE_UNION_COUNCIL_AVAILABLE_MESSAGE: "The next session of the Union Council may now be called."
  MESSAGE_TYPE_UNION_COUNCIL_AVAILABLE_TITLE: "Union Council"
+ MESSAGE_TYPE_ALLIANCE_COUNCIL_AVAILABLE_TITLE: "Alliance Council"
+ MESSAGE_TYPE_ALLIANCE_COUNCIL_AVAILABLE_MESSAGE: "The next session of the Alliance Council may now be called."
 
 
  MESSAGE_TYPE_KATRIC_ARK_KATRA_ADDED_MESSAGE: "$LEADER|Y$'s katra has been emplaced within the Katric Ark on $PLANET|Y$."
@@ -208,6 +210,7 @@
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_akritirian_tiral: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$akritirian_tiral$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$akritirian_tiral_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_amarie_cruiser: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$amarie_cruiser$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$amarie_cruiser_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_andorian_ambika: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$andorian_ambika$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$andorian_ambika_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
+ MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_andorian_keth_thar: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$andorian_keth_thar$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$andorian_keth_thar_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_andorian_arev_challorn: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$andorian_arev_challorn$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$andorian_arev_challorn_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_andorian_atlirith: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$andorian_atlirith$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$andorian_atlirith_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_andorian_charal_xc: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$andorian_charal_xc$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$andorian_charal_xc_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
@@ -604,7 +607,7 @@
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_klingon_norgh: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$klingon_norgh$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$klingon_norgh_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_klingon_pagh: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$klingon_pagh$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$klingon_pagh_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_klingon_qahos: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$klingon_qahos$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$klingon_qahos_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
- MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_klingon_komo_val: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$komo_val$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$komo_val_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
+ MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_klingon_komo_val: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$klingon_komo_val$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$klingon_komo_val_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_klingon_qud: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$klingon_qud$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$klingon_qud_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_klingon_qunhoh_pk: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$klingon_qunhoh_pk$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$klingon_qunhoh_pk_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_klingon_qunhoh: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$klingon_qunhoh$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$klingon_qunhoh_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
@@ -640,7 +643,7 @@
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_krenim_moment: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$krenim_moment$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$krenim_moment_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_kzinti_auratai: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$kzinti_auratai$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$kzinti_auratai_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_kzinti_dastalkur: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$kzinti_dastalkur$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$kzinti_dastalkur_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
- MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_kzinti_bieter: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$kzinti_bieter$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$kzinti_bieter_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
+ MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_kzinti_bietir: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$kzinti_bietir$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$kzinti_bietir_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_kzinti_chausr: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$kzinti_chausr$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$kzinti_chausr_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_kzinti_pardalisar: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$kzinti_pardalisar$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$kzinti_pardalisar_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_kzinti_pardinenar: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$kzinti_pardinenar$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$kzinti_pardinenar_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
@@ -694,6 +697,7 @@
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_nygean_rejesk: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$nygean_rejesk$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$nygean_rejesk_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_nygean_vekto: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$nygean_vekto$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$nygean_vekto_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_orion_buccaneer: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$orion_buccaneer$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$orion_buccaneer_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
+ MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_orion_puppeteer: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$orion_puppeteer$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$orion_puppeteer_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_orion_corsair: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$orion_corsair$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$orion_corsair_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_orion_cutlass: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$orion_cutlass$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$orion_cutlass_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_orion_delinquent: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$orion_delinquent$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$orion_delinquent_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
@@ -735,7 +739,7 @@
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_rigelian_craftsman: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$rigelian_craftsman$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$rigelian_craftsman_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_rigelian_journeyman: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$rigelian_journeyman$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$rigelian_journeyman_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_romulan_ael_hatham: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$romulan_ael_hatham$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$romulan_ael_hatham_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
- MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_romulan_morlasasi_stelam: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$romulan_romulan_morlasasi$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$romulan_morlasasi_stelam_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
+ MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_romulan_morlasasi_stelam: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$romulan_romulan_morlasasi_stelam$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$romulan_morlasasi_stelam_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_romulan_aenhai_vath: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$romulan_aenhai_vath$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$romulan_aenhai_vath_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_romulan_amar: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$romulan_amar$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$romulan_amar_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_romulan_arhael: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$romulan_arhael$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$romulan_arhael_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
@@ -882,6 +886,7 @@
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_starfleet_ferrus: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$starfleet_ferrus$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$starfleet_ferrus_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_starfleet_firebrand: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$starfleet_firebrand$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$starfleet_firebrand_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_starfleet_fisher: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$starfleet_fisher$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$starfleet_fisher_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
+ MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_nsea_evolution: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$nsea_evolution$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$nsea_evolution_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_starfleet_freedom: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$starfleet_freedom$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$starfleet_freedom_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_starfleet_galaxy_separation_1: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$starfleet_galaxy_separation_1$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$starfleet_galaxy_separation_1_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_starfleet_galaxy_separation_2: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$starfleet_galaxy_separation_2$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$starfleet_galaxy_separation_2_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
@@ -1038,6 +1043,8 @@
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_tholian_tarantula: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$tholian_tarantula$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$tholian_tarantula_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_tholian_titanoeci: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$tholian_titanoeci$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$tholian_titanoeci_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_trabe_autocrat: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$trabe_autocrat$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$trabe_autocrat_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
+ MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_trabe_overseer: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$trabe_overseer$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$trabe_overseer_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
+ MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_trabe_executor: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$trabe_executor$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$trabe_executor_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_trabe_director: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$trabe_director$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$trabe_director_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_trabe_overlord: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$trabe_overlord$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$trabe_overlord_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_trabe_severance: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$trabe_severance$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$trabe_severance_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
@@ -1074,6 +1081,8 @@
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_vau_nakat_kel: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$vau_nakat_kel$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$vau_nakat_kel_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_vau_nakat_rev: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$vau_nakat_rev$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$vau_nakat_rev_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_vau_nakat_vun: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$vau_nakat_vun$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$vau_nakat_vun_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
+ MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_vedalan_starblade: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$vedalan_starblade$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$vedalan_starblade_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
+ MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_vedalan_aska: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$vedalan_aska$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$vedalan_aska_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_vidiian_comfort: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$vidiian_comfort$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$vidiian_comfort_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_vidiian_ward: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$vidiian_ward$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$vidiian_ward_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
  MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_vidiian_grace: "$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_1$$vidiian_grace$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_2$$vidiian_grace_plural$$MESSAGE_TYPE_RETIRED_SHIP_MESSAGE_part_3$"
@@ -1168,6 +1177,8 @@
 
  MESSAGE_SUBJECT_LEVEL_UP_specialist_ufp_member_world_TITLE: "$MESSAGE_SUBJECT_LEVEL_UP_TITLE$"
  MESSAGE_SUBJECT_LEVEL_UP_specialist_isu_member_world_TITLE: "$MESSAGE_SUBJECT_LEVEL_UP_TITLE$"
+ MESSAGE_SUBJECT_LEVEL_UP_specialist_iap_member_world_TITLE: "$MESSAGE_SUBJECT_LEVEL_UP_TITLE$"
+ MESSAGE_SUBJECT_LEVEL_UP_specialist_gu_member_world_TITLE: "$MESSAGE_SUBJECT_LEVEL_UP_TITLE$"
  MESSAGE_SUBJECT_LEVEL_UP_specialist_dominion_member_TITLE: "$MESSAGE_SUBJECT_LEVEL_UP_TITLE$"
  MESSAGE_SUBJECT_LEVEL_UP_specialist_great_house_TITLE: "$MESSAGE_SUBJECT_LEVEL_UP_TITLE$"
  MESSAGE_SUBJECT_LEVEL_UP_specialist_occupation_authority_TITLE: "$MESSAGE_SUBJECT_LEVEL_UP_TITLE$"
@@ -1175,8 +1186,12 @@
  
  MESSAGE_WE_LEVEL_UP_specialist_ufp_member_world_TITLE: "$MESSAGE_WE_LEVEL_UP_TITLE$"
  MESSAGE_WE_LEVEL_UP_specialist_isu_member_world_TITLE: "$MESSAGE_WE_LEVEL_UP_TITLE$"
+ MESSAGE_WE_LEVEL_UP_specialist_iap_member_world_TITLE: "$MESSAGE_WE_LEVEL_UP_TITLE$"
+ MESSAGE_WE_LEVEL_UP_specialist_gu_member_world_TITLE: "$MESSAGE_WE_LEVEL_UP_TITLE$"
  MESSAGE_WE_LEVEL_UP_specialist_dominion_member_TITLE: "$MESSAGE_WE_LEVEL_UP_TITLE$"
  MESSAGE_WE_LEVEL_UP_specialist_great_house_TITLE: "$MESSAGE_WE_LEVEL_UP_TITLE$"
+ MESSAGE_WE_LEVEL_UP_specialist_pirate_house_TITLE: "$MESSAGE_WE_LEVEL_UP_TITLE$"
+
  MESSAGE_WE_LEVEL_UP_specialist_occupation_authority_TITLE: "Occupation Authority $MESSAGE_WE_LEVEL_UP_TITLE$"
 
  MESSAGE_TYPE_FLEET_MOTHBALLING_MESSAGE: "The $FLEET|H$ has arrived at $PLANET$ in order to commence §Hmothballing operations§!. \n\nThe fleet will be inoperable until reactivated."
@@ -1374,7 +1389,7 @@
  kruvang_catch_phrase: "I will not perish with my mission incomplete!"
  kurn_backstory: "Born 2345, §Y[This.GetName]§!, son of Mogh, is a skilled [This.Species.GetName] warrior and battlefield commander. Headstrong but tempered by an unbreakable sense of honour and duty."
  kurn_catch_phrase: "A Klingon's honour means more to him than his life."
- laga_makbar_backstory: "§Y[This.GetName]§! is a high-ranking Archon in the [This.Species.GetName] judicial system, with deep connections to [Owner.GetSpyAgencyDefinitive]."
+ laga_makbar_backstory: "§Y[This.GetName]§! is a high-ranking Archon in the [This.Species.GetName] judicial system, with deep connections to [Owner.GetSpyServiceDefinitive]."
  laga_makbar_catch_phrase: "We believe in swift justice."
  landru_catch_backstory: "Created thousands of years ago by a Betan engineer of the same name, §Y[This.GetName]§! interacts via a holographic projection."
  landru_catch_phrase: "Landru seeks tranquillity. Peace for all. The universal good."
@@ -1524,7 +1539,7 @@
  vorik_backstory: "Born 2350, §Y[This.GetName]§! is a [This.Species.GetName] engineer with a particular talent for advanced propulsion system design and optimisation."
  vorik_catch_phrase: "The resolution must be that we become mates. It is only logical!"
  weyoun_backstory: "§Y[This.GetName]'s§! initial assignments involved delicate negotiations and intelligence gathering, where [This.GetHerHis] innate ability to navigate complex political landscapes and [This.GetHerHis] unwavering dedication quickly drew the attention of [This.GetHerHis] superiors."
- weyoun_catch_phrase: "The [Dominion] has endured for over 2,000 years, and will continue to endure."
+ weyoun_catch_phrase: "The Dominion has endured for over 2,000 years, and will continue to endure."
  william_riker_backstory: "Born 2335, §Y[This.GetName]§! is among the finest officers of [This.GetHerHis] generation. An accomplished tactician, credited with developing numerous novel and unorthadox strategies. Goes by §Y'Will'§!."
  william_riker_catch_phrase: "Some days you get the bear, and some days the bear gets you."
  worf_backstory: "Born 2340, §Y[This.GetName]§!, son of Mogh, is a [This.Species.GetName] warrior of indomitable courage, integrity, and honour. Known by name throughout [This.Species.GetName] society. A master of the bat'leth, mek'leth and kur'leth."
@@ -1681,23 +1696,41 @@
  pran_catch_phrase: "Only cowards withdraw. We do not surrender."
 
  berlinghoff_rasmussen_backstory: "§Y[This.GetName]§!'s appearance from the future was intended to be temporary, to study the past first hand."
- berlinghoff_rasmussen_phrase: "I wasn't here to help. I was here to watch."
+ berlinghoff_rasmussen_catch_phrase: "I wasn't here to help. I was here to watch."
 
- zalkat_dissident_phrase: "Damn the hoofs of Malkus."
+ zalkat_dissident_catch_phrase: "Damn the hoofs of Malkus."
  zalkat_dissident_backstory: "A dissident who escaped from a parallel quantum reality where the Zalkat Union endured to the modern day, [Root.GetName] is committed to repaying [Root.GetHerHis] debt to the [Owner.GetName]."
 
  xyrillian_pregnancy_offspring_backstory: "§Y[This.GetName]§! has joined [Owner.GetNavyNameDefinitive] in order to learn more about the culture of their one-time parental host."
  xyrillian_pregnancy_offspring_adopted_backstory: "Having been raised by [This.GetHerHis] adopted parent following an unexpected accidental impregnation, §Y[This.GetName]§! serves in their footsteps."
 
 
- zefram_cochrane_phrase: "Let history make its own judgements."
+ zefram_cochrane_catch_phrase: "Let history make its own judgements."
  zefram_cochrane_backstory: "A pioneer in the field of Warp Theory, [This.GetName] was thought lost following [This.GetHerHis] disappearance in 2117."
 
 
  tasha_yar_clone_catch_phrase: "For the Guard."
  tasha_yar_clone_backstory: "A traveller from a different quantum reality and one of many cloned sisters of the now-deceased §BTasha Yar§!, §Y[This.GetName]§! is dedicated to minimising the scale of cross-dimensional travel."
  purple_data_catch_phrase: "A missed opportunity when purple is an option."
- purple_data_backstory: "A traveller from a different quantum reality, §[This.GetName]! is an Android and capable of tremendeous feats of endurance and intellect."
+ purple_data_backstory: "A traveller from a different quantum reality, §B[This.GetName]§!! is an Android and capable of tremendeous feats of endurance and intellect."
 
  morgan_bateson_catch_phrase: "There's no time like the present."
  morgan_bateson_backstory: "§Y[This.GetName]§! is a disciplined Starfleet officer who earned [This.GetHerHis] command through steady competence. Known for [This.GetHerHis] calm judgement and adherence to protocol, [This.GetSheHe] inspires confidence in those who serve under [This.GetHerHis] command."
+
+
+ conduit_17_backstory: "Over six hundred thousand years old, §Y[This.GetName]§! was created to guard a gangerous technology created by a renegade faction within the §YTkon Empire§!. With the Tkon now dead, [This.GetSheHe] has offered [This.GetHerHis] service."
+ conduit_17_catch_phrase: "Perhaps new challenges await above the waves."
+
+ tchar_backstory: "The former Prince of Skorr, Tchar serves now to pay the debt [This.GetHerHis] crimes demanded."
+ tchar_catch_phrase: "We are a civilised people because of Alar."
+
+
+
+ pavel_chekov_catch_phrase: "I am proud of what I am. I believe in what I do. Can you say that?"
+ pavel_chekov_backstory: "Regarded as a highly competent junior officer, §Y[This.GetName]§! shows aptitude across a number of stations."
+
+
+ ice_and_fire_andorian_vulcan_captain_backstory: "The progeny of §BVulcan§! and §BAndorian§! survivors of a subspace disaster, §Y[This.GetName]§! has extensive experience of the chalenges of life aboard ship."
+ ice_and_fire_andorian_vulcan_captain_catch_phrase: "Sublight travel is no way to see the galaxy."
+
+ 
